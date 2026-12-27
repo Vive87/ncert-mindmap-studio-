@@ -1,0 +1,22 @@
+{
+  "name": "NCERT MindMap Studio",
+  "short_name": "MindMap Studio",
+  "id": "com.ncertmindmap.studio",
+  "description": "NCERT PDF reader and interactive mind map studio for teachers",
+  "start_url": "/ncert-mindmap-studio-/",
+  "scope": "/ncert-mindmap-studio-/",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#0f172a",
+  "theme_color": "#111f40",
+  "dir": "ltr",
+  "lang": "en",
+  "icons": [
+    {
+      "src": "./icon.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
